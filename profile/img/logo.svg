@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 40" width="160" height="40">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@600&amp;display=swap');
+    </style>
+  </defs>
+  <!-- Standard version -->
+  <text x="0" y="30" font-family="'Outfit', Arial, sans-serif" font-size="28" font-weight="600" letter-spacing="-0.02em">
+    <tspan fill="#1A1A1A">Align</tspan><tspan fill="#1B54FF">IT</tspan>
+  </text>
+</svg>
